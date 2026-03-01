@@ -5,7 +5,7 @@ import _debounce from "lodash/debounce";
 import { Grid } from "@material-ui/core";
 import { withTheme, withStyles } from "@material-ui/core/styles";
 
-import { withModulesManager, formatMessage, TextInput, NumberInput, PublishedComponent } from "@openimis/fe-core";
+import { withModulesManager, formatMessage, TextInput, NumberInput, PublishedComponent } from "@stssocialst-stp/fe-core";
 import { CONTAINS_LOOKUP, DEFAULT, DEFUALT_DEBOUNCE_TIME } from "../constants";
 import InvoiceStatusPicker from "../pickers/InvoiceStatusPicker";
 import ThirdPartyTypePickerBill from "../pickers/ThirdPartyTypePickerBill";

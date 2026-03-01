@@ -1,6 +1,6 @@
 import React from "react";
 import { Grid, Divider, Typography } from "@material-ui/core";
-import { withModulesManager, TextInput, FormattedMessage, PublishedComponent, NumberInput } from "@openimis/fe-core";
+import { withModulesManager, TextInput, FormattedMessage, PublishedComponent, NumberInput } from "@stssocialst-stp/fe-core";
 import { injectIntl } from "react-intl";
 import { withTheme, withStyles } from "@material-ui/core/styles";
 import SubjectTypePickerBill from "../pickers/SubjectTypePickerBill";

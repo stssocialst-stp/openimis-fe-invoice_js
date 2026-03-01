@@ -7,7 +7,7 @@ import {
   parseData,
   pageInfo,
   decodeId,
-} from "@openimis/fe-core";
+} from "@stssocialst-stp/fe-core";
 import { REQUEST, SUCCESS, ERROR } from "./util/action-type";
 import { getEnumValue } from "./util/enum";
 

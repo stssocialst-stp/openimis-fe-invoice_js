@@ -20,7 +20,7 @@ import {
   historyPush,
   downloadExport,
   decodeId,
-} from "@openimis/fe-core";
+} from "@stssocialst-stp/fe-core";
 import { fetchBills, deleteBill, fetchBillsExport } from "../actions";
 import {
   DEFAULT_PAGE_SIZE,

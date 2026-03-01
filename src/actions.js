@@ -1,4 +1,4 @@
-import { graphql, formatPageQuery, formatPageQueryWithCount, formatMutation } from "@openimis/fe-core";
+import { graphql, formatPageQuery, formatPageQueryWithCount, formatMutation } from "@stssocialst-stp/fe-core";
 import { ACTION_TYPE } from "./reducer";
 import { ERROR, REQUEST, SUCCESS } from "./util/action-type";
 

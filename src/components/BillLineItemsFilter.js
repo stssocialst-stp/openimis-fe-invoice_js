@@ -4,7 +4,7 @@ import _debounce from "lodash/debounce";
 import { Grid } from "@material-ui/core";
 import { withTheme, withStyles } from "@material-ui/core/styles";
 
-import { TextInput, NumberInput, useModulesManager } from "@openimis/fe-core";
+import { TextInput, NumberInput, useModulesManager } from "@stssocialst-stp/fe-core";
 import { CONTAINS_LOOKUP, DEFAULT, DEFUALT_DEBOUNCE_TIME } from "../constants";
 
 const styles = (theme) => ({

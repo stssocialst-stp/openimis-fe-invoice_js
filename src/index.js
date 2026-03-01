@@ -1,6 +1,6 @@
 import React from "react";
 import { DoubleArrow } from "@material-ui/icons";
-import { FormattedMessage } from "@openimis/fe-core";
+import { FormattedMessage } from "@stssocialst-stp/fe-core";
 import messages_en from "./translations/en.json";
 import reducer from "./reducer";
 import flatten from "flat";

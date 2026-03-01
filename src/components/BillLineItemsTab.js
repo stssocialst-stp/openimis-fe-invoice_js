@@ -1,6 +1,6 @@
 import React from "react";
 import { Tab } from "@material-ui/core";
-import { formatMessage, PublishedComponent } from "@openimis/fe-core";
+import { formatMessage, PublishedComponent } from "@stssocialst-stp/fe-core";
 import { BILL_LINE_ITEMS_TAB_VALUE } from "../constants";
 import BillLineItemsSearcher from "./BillLineItemsSearcher";
 

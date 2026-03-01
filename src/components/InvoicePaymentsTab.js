@@ -1,6 +1,6 @@
 import React from "react";
 import { Tab } from "@material-ui/core";
-import { formatMessage, PublishedComponent, FormattedMessage } from "@openimis/fe-core";
+import { formatMessage, PublishedComponent, FormattedMessage } from "@stssocialst-stp/fe-core";
 import { INVOICE_PAYMENTS_TAB_VALUE, RIGHT_INVOICE_PAYMENT_SEARCH, RIGHT_INVOICE_PAYMENT_CREATE } from "../constants";
 import InvoicePaymentsSearcher from "./InvoicePaymentsSearcher";
 import { Grid, Typography } from "@material-ui/core";

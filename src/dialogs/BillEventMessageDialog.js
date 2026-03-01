@@ -10,7 +10,7 @@ import {
   FormattedMessage,
   TextInput,
   formatMessageWithValues,
-} from "@openimis/fe-core";
+} from "@stssocialst-stp/fe-core";
 import { Fab, Grid } from "@material-ui/core";
 import { withTheme, withStyles } from "@material-ui/core/styles";
 import { createBillEventType } from "../actions";

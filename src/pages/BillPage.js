@@ -15,7 +15,7 @@ import {
   coreConfirm,
   journalize,
   useModulesManager,
-} from "@openimis/fe-core";
+} from "@stssocialst-stp/fe-core";
 import { fetchBill, deleteBill } from "../actions";
 import { STATUS, RIGHT_BILL_SEARCH, DEFAULT, WORKER_VOUCHER_HEAD_PANEL_CONTRIB } from "../constants";
 import BillHeadPanel from "../components/BillHeadPanel";

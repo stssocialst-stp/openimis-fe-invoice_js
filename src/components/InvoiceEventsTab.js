@@ -1,6 +1,6 @@
 import React from "react";
 import { Tab } from "@material-ui/core";
-import { formatMessage, PublishedComponent, FormattedMessage } from "@openimis/fe-core";
+import { formatMessage, PublishedComponent, FormattedMessage } from "@stssocialst-stp/fe-core";
 import { INVOICE_EVENTS_TAB_VALUE, RIGHT_INVOICE_EVENT_SEARCH, RIGHT_INVOICE_EVENT_CREATE_MESSAGE } from "../constants";
 import { Grid, Typography } from "@material-ui/core";
 import CreateInvoiceEventMessageDialog from "../dialogs/InvoiceEventMessageDialog";

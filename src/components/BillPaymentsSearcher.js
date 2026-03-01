@@ -13,7 +13,7 @@ import {
   formatDateFromISO,
   withModulesManager,
   coreConfirm,
-} from "@openimis/fe-core";
+} from "@stssocialst-stp/fe-core";
 import { fetchBillPayments, deleteBillPayment } from "../actions";
 import { DEFAULT_PAGE_SIZE, EMPTY_STRING, RIGHT_BILL_PAYMENT_DELETE, ROWS_PER_PAGE_OPTIONS } from "../constants";
 import { ACTION_TYPE } from "../reducer";

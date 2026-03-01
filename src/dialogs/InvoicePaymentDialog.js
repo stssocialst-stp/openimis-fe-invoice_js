@@ -14,7 +14,7 @@ import {
   NumberInput,
   formatMessageWithValues,
   formatMessage,
-} from "@openimis/fe-core";
+} from "@stssocialst-stp/fe-core";
 import { Fab, Grid, IconButton, Tooltip } from "@material-ui/core";
 import { withTheme, withStyles } from "@material-ui/core/styles";
 import { createPaymentInvoiceWithDetail, updateInvoicePayment } from "../actions";

@@ -2,7 +2,7 @@ import React from "react";
 import { injectIntl } from "react-intl";
 import { connect } from "react-redux";
 import { DoubleArrow } from "@material-ui/icons";
-import { formatMessage, MainMenuContribution, withModulesManager } from "@openimis/fe-core";
+import { formatMessage, MainMenuContribution, withModulesManager } from "@stssocialst-stp/fe-core";
 import {
   LEGAL_AND_FINANCE_MAIN_MENU_CONTRIBUTION_KEY,
   RIGHT_INVOICE_SEARCH,
