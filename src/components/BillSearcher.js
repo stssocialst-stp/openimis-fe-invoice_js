@@ -278,7 +278,7 @@ const BillSearcher = ({
   return (
     <div>
       <Searcher
-            quickSearch={{ filterKey: "code_Icontains", placeholder: "Pesquisar por código, sujeito..." }}
+            quickSearch={{ filterKey: "code_Icontains", placeholder: "Pesquisar por código..." }}
             persistFilters
             searcherKey="invoice_bills"
         module="bill"
