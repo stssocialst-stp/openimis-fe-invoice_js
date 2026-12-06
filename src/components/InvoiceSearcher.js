@@ -169,6 +169,9 @@ const InvoiceSearcher = ({
 
   return (
     <Searcher
+            quickSearch={{ filterKey: "search", placeholder: "Pesquisar por código, sujeito..." }}
+            persistFilters
+            searcherKey="invoice_invoices"
       module="invoice"
       FilterPane={InvoiceFilter}
       fetch={fetch}
