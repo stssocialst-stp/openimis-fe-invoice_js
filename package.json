@@ -1,9 +1,9 @@
 {
   "name": "@stssocialst-stp/fe-invoice",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "license": "AGPL-3.0-only",
   "description": "openIMIS Frontend Invoice module",
-   "repository": {
+  "repository": {
     "type": "git",
     "url": "https://github.com/stssocialst-stp/openimis-fe-invoice_js"
   },
@@ -19,7 +19,7 @@
   "scripts": {
     "build": "rollup -c",
     "start": "rollup -c -w",
-    "prepare":"npm run build"
+    "prepare": "npm run build"
   },
   "peerDependencies": {
     "react-intl": "^5.8.1"
